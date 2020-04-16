@@ -9,6 +9,8 @@ The main goal of the event is to get people to familiarize with reaction network
 
 The format is such that participants can experiment at their own pace over a couple of days as they progress towards a complete calculation.  
 
+We have organized a few online "events" (see ) to mentor participants in the process and 
+
 
 ### _Code of conduct_
  
