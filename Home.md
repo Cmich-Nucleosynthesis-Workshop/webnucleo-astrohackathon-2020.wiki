@@ -11,7 +11,8 @@ The format is such that participants can experiment at their own pace over a cou
 
 We have organized a few online "events" (see [schedule](https://github.com/Cmich-Nucleosynthesis-Workshop/webnucleo-astrohackathon-2020/wiki/Schedule-(Tentative))) to mentor participants in the process and provide some common point of reference.
 
-A general meeting session will be continuously open on Friday, with senior participants available to answer questions. We’ll also have a couple of help sessions during the weekend. Otherwise make a post in the Help Me discussion board of Github, which will be regularly monitored.
+A general meeting session will be continuously open on Friday, with senior participants available to answer questions. We’ll also have a couple of help sessions during the weekend. 
+Otherwise make a post in the [Help Me discussion thread](https://github.com/orgs/Cmich-Nucleosynthesis-Workshop/teams/students/discussions/8) on Github, which will be regularly monitored.
 
 
 ### _Code of conduct_
