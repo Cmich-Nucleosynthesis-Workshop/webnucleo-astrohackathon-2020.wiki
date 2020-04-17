@@ -6,10 +6,10 @@ Join a team now to participate in the first Clemson-CMU Astrophysics Hackathon s
 
 **When:** Friday, April 17th- Monday, April 20th   
 **How:** Online hackathon using the Webnucleo reaction network code (see GitHub section).
-
+**Goal:** Use webnucleo for an application of your choice in nuclear astrophysics.
 ***
 
-The main goal of the event is to get people to familiarize with reaction network calculations and most importantly to inspire them to work together in order to use the software in a creative way.
+The event aims to get people to familiarize with reaction network calculations and most importantly to inspire them to work together in order to use the software in a creative way.
 
 The format is such that participants can experiment at their own pace over a couple of days as they progress towards a complete calculation.  
 
