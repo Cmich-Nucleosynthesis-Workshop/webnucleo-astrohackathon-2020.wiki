@@ -1,0 +1,1 @@
+[https://github.com/orgs/Cmich-Nucleosynthesis-Workshop/teams/students](https://github.com/orgs/Cmich-Nucleosynthesis-Workshop/teams/students)
