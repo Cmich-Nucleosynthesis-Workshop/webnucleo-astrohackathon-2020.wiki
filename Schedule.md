@@ -2,6 +2,9 @@
 Help session if you need assistance installing Docker and get Webnucleo on your computer. Link: https://cmich.webex.com/meet/estra1a
 
 ### General session #1: Hackathon Opening. Friday at 1:15 pm. 
+Zoom link: [https://clemson.zoom.us/j/94594914791](https://clemson.zoom.us/j/94594914791) 
+
+The meeting will be open from 1 pm. The opening session will start at 1:15 pm.  
 Welcome and a brief introduction to Webnucleo and the Hackathon’s logistics. We’ll provide a meeting link through GitHub.
  
 ### Teamwork Session #1:
