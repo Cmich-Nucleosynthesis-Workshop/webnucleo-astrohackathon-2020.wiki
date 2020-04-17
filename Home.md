@@ -20,4 +20,10 @@ Otherwise make a post in the [Help Me discussion thread](https://github.com/orgs
 
 
 ***
+### Judgement Criteria
+ We will judge based on the following criteria
 
+* Originality/Creativity of the work
+* Quality of Visuals/Presentation of Results
+* The usefulness of the result within the science context of nuclear astrophysics
+* The technical difficulty of the work.
