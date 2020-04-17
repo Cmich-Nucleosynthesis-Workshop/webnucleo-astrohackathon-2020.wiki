@@ -28,4 +28,4 @@ Otherwise make a post in the [Help Me discussion thread](https://github.com/orgs
 * The usefulness of the result within the science context of nuclear astrophysics
 * The technical difficulty of the work.
 
-Deliverable: your team will be judged based on the content of the Team's Wiki page. You should include a brief explanation of the nuclear astrophysics question that you addressed with Webnucleo, and describe your conclusions for the project. Include also the results, e.g. plots and movies, that support your conclusions.
+***Deliverable:*** your team will be judged based on the content of the Team's Wiki page. You should include a brief explanation of the nuclear astrophysics question that you addressed with Webnucleo, and describe your conclusions for the project. Include also the results, e.g. plots and movies, that support your conclusions.
