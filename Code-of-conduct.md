@@ -2,7 +2,7 @@
  
 _We adopt the JINA code of conduct for workshops and conferences: https://www.jinaweb.org/jina-cee-conference-code-conduct_
  
-_JINA-CEE Code of Conduct_
+### _JINA-CEE Code of Conduct_
  
 _JINA-CEE workshops and conferences are committed to providing a safe, harassment and discrimination-free environment for everyone._
  
