@@ -23,4 +23,14 @@ Teams present their astrophysics projects and get feedback from mentors and othe
 The teams are in control of their own schedule over the weekend. Submit your final code and results by 8 am Monday.
  
 ### General session #4:Grand Finale! Monday at 1 pm. 
-Teams present final results. Award sessions! 
+
+Your team present main results of your project: 
+
+* The science question
+* How you used Webnucleo
+* Interesting results
+* Conclusion
+
+We encourage you to use the Wiki pages for the presentation.
+
+Presentation followed by the **Awards Sessions** 
